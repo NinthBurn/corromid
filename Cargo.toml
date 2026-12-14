@@ -1,0 +1,10 @@
+[package]
+name = "corroded"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rustysynth-ext = "1.5"
+rusty_mp3 = "1.2.5"
+rusty_vorbis = "0.1.5"
+hound = "3.5.1"
